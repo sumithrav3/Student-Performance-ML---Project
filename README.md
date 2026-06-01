@@ -1,4 +1,4 @@
-# 🎯 Student Performance Prediction (Machine Learning)
+# 🎯 Student Performance Prediction
 
 ## 📌 Overview
 This project predicts whether a student will pass or fail based on academic and behavioral data using machine learning techniques.
